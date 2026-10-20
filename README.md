@@ -1,5 +1,7 @@
 # Demand Forecasting and Cost-Aware Stocking
 
+**Authors:** Yu Han · Melisa Subasi · Meron Hagos · Alejandro Rivas
+
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bodhi584/rohlik-demand-forecasting-cost-aware-stocking/blob/main/notebooks/demand_forecasting_cost_aware_stocking.ipynb)
 
 [Review the notebook](notebooks/demand_forecasting_cost_aware_stocking.ipynb) · [See the results](#results) · [Inspect or rerun](#inspect-or-rerun-the-analysis) · [Read the data notes](data/README.md) · [Reuse this project](docs/REUSE_GUIDE.md)
